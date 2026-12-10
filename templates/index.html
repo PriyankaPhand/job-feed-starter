@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobFeed - Find Your First Job</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Job<span>Feed</span></div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="#jobs">Find Jobs</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Find Your Dream Job</h1>
+        <p>Discover fresher-friendly opportunities and start your career.</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="keyword"
+                placeholder="Job title or keyword"
+            >
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city (e.g. Pune)"
+            >
+
+            <button id="searchBtn">Search Jobs</button>
+        </div>
+
+        <label class="filter">
+            <input type="checkbox" id="fresherOnly" checked>
+            Show fresher jobs only
+        </label>
+    </section>
+
+    <main id="jobs" class="container">
+
+        <div class="section-heading">
+            <h2>Available Jobs</h2>
+            <p id="jobCount">Loading jobs...</p>
+        </div>
+
+        <div id="jobList" class="job-grid">
+            <!-- Job cards will be displayed here -->
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 JobFeed. Built with Flask, HTML, CSS and JavaScript.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
